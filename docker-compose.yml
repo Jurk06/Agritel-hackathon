@@ -1,0 +1,13 @@
+version: "4.43"
+
+services:
+  agriintel:
+    build: .
+    container_name: agriintel_app
+    ports:
+      - "8501:8501"
+    environment:
+      - OLLAMA_HOST=http://host.docker.internal:11434
+    volumes:
+      - .:/app
+    depends_on: []
